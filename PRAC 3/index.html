@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Student Grading System</h2>
+
+    <form id="gradeForm">
+
+        <div class="row">
+            <label for="name">Student Name</label>
+            <input type="text" id="name">
+        </div>
+
+        <div class="row">
+            <label for="js">JavaScript</label>
+            <input type="number" id="js" min="0" max="100">
+        </div>
+
+        <div class="row">
+            <label for="cc">Compiler Construction</label>
+            <input type="number" id="cc" min="0" max="100">
+        </div>
+
+        <div class="row">
+            <label for="cn">Computer Networks</label>
+            <input type="number" id="cn" min="0" max="100">
+        </div>
+
+        <div class="row">
+            <label for="uied">UIED</label>
+            <input type="number" id="uied" min="0" max="100">
+        </div>
+
+        <button type="submit">Calculate Result</button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Total Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Cart Total Calculator</h2>
+
+    <div class="inputs">
+        <input type="text" id="name" placeholder="Item Name">
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="qty" placeholder="Quantity">
+        <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Item</th>
+                <th>Price (₹)</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="cartBody"></tbody>
+
+    </table>
+
+    <div class="summary">
+
+        <p><strong>Subtotal :</strong> <span id="subtotal">₹0.00</span></p>
+
+        <p><strong>Discount :</strong> <span id="discount">₹0.00</span></p>
+
+        <p><strong>Final Total :</strong> <span id="final">₹0.00</span></p>
+
+        <p><strong>Minimum Price Item :</strong> <span id="minItem">-</span></p>
+
+        <p><strong>Maximum Price Item :</strong> <span id="maxItem">-</span></p>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="calculateCart()">Calculate</button>
+
+        <button onclick="showExpensiveItems()">Filter > ₹1000</button>
+
+        <button onclick="addFirstItem()">Unshift</button>
+
+        <button onclick="removeFirstItem()">Shift</button>
+
+        <button onclick="removeLastItem()">Pop</button>
+
+        <button onclick="copyCart()">Slice</button>
+
+        <button onclick="clearCart()">Clear Cart</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
