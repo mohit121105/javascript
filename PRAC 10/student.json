@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Student 1",
+    "age": 20,
+    "rollNo": 101
+  },
+  {
+    "name": "Student 2",
+    "age": 19,
+    "rollNo": 102
+  },
+  {
+    "name": "Student 3",
+    "age": 21,
+    "rollNo": 103
+  },
+  {
+    "name": "Student 4",
+    "age": 20,
+    "rollNo": 104
+  }
+]

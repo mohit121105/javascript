@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Student 1",
+    "id": "ST101",
+    "department": "Computer Science",
+    "marks": 88
+  },
+  {
+    "name": "Student 2",
+    "id": "ST102",
+    "department": "Information Technology",
+    "marks": 92
+  },
+  {
+    "name": "Student 3",
+    "id": "ST103",
+    "department": "Electronics",
+    "marks": 85
+  }
+]

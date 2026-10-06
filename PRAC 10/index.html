@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Details</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    th,
+    td {
+      border: 1px solid #333;
+      padding: 8px 12px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Student Details</h1>
+    <button id="load-data" type="button">Load data</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <table id="student-details" hidden>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Age</th>
+          <th scope="col">Roll number</th>
+        </tr>
+      </thead>
+      <tbody id="student-row"></tbody>
+    </table>
+  </main>
+
+  <script>
+    async function loadStudentDetails() {
+      const status = document.getElementById("status");
+      const details = document.getElementById("student-details");
+      const button = document.getElementById("load-data");
+
+      button.disabled = true;
+      status.textContent = "Loading student details...";
+
+      try {
+        const response = await fetch("student.json");
+        if (!response.ok) {
+          throw new Error(`Request failed with status ${response.status}`);
+        }
+
+        const students = await response.json();
+        const rows = document.createDocumentFragment();
+        students.forEach((student) => {
+          const row = document.createElement("tr");
+          [student.name, student.age, student.rollNo].forEach((value) => {
+            const cell = document.createElement("td");
+            cell.textContent = value;
+            row.appendChild(cell);
+          });
+          rows.appendChild(row);
+        });
+        document.getElementById("student-row").replaceChildren(rows);
+        details.hidden = false;
+        status.textContent = "Student details loaded.";
+      } catch (error) {
+        status.textContent = `Could not load student details: ${error.message}`;
+      } finally {
+        button.disabled = false;
+      }
+    }
+
+    document.getElementById("load-data").addEventListener("click", loadStudentDetails);
+  </script>
+</body>
+</html>
