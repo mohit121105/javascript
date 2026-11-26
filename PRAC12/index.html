@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff9ed">
+  <title>My Tasks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="main-panel" id="tasks">
+      <header class="topbar">
+        <div class="topbar-right">
+          <time id="live-clock" aria-label="Current time">--:--:--</time>
+          <button class="reset-button" id="start-over" type="button" title="Clear all tasks and start over">↺ Start Over</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="welcome-row">
+          <p class="eyebrow" id="today-date">TODAY</p>
+        </section>
+
+        <section class="summary-grid" aria-label="Task summary">
+          <article class="summary-card total-card">
+            <div class="summary-top"><span>Total tasks</span></div>
+            <strong id="total-count">0</strong>
+          </article>
+          <article class="summary-card done-card">
+            <div class="summary-top"><span>Completed</span></div>
+            <strong id="completed-count">0</strong>
+          </article>
+          <article class="summary-card progress-card">
+            <div class="summary-top"><span>Progress</span></div>
+            <strong><span id="progress-percent">0</span><small>%</small></strong>
+            <div class="progress-track" role="progressbar" aria-label="Task completion progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span id="progress-bar"></span>
+            </div>
+          </article>
+        </section>
+
+        <section class="task-section" aria-label="Task list">
+          <div class="section-heading">
+            <button class="import-button" id="load-samples" type="button">
+              <span aria-hidden="true">↓</span> Sample tasks
+            </button>
+          </div>
+
+          <form class="add-task-form" id="task-form">
+            <label class="sr-only" for="task-input">Add a task</label>
+            <span class="input-plus" aria-hidden="true">＋</span>
+            <input id="task-input" name="task" type="text" maxlength="120" placeholder="What would you like to get done?" autocomplete="off" required>
+            <label class="sr-only" for="task-priority">Task priority</label>
+            <select id="task-priority" name="priority" aria-label="Task priority">
+              <option value="normal">Normal</option>
+              <option value="high">High priority</option>
+              <option value="low">Low priority</option>
+            </select>
+            <button class="add-button" type="submit">Add task <span aria-hidden="true">↗</span></button>
+          </form>
+
+          <div class="task-toolbar">
+            <div class="filter-tabs" role="group" aria-label="Filter tasks">
+              <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">All <span id="all-tab-count">0</span></button>
+              <button type="button" class="filter-tab" data-filter="active" aria-pressed="false">To do</button>
+              <button type="button" class="filter-tab" data-filter="completed" aria-pressed="false">Done</button>
+            </div>
+          </div>
+
+          <ul class="task-list" id="task-list" aria-live="polite"></ul>
+          <div class="empty-state" id="empty-state">
+            <div class="empty-illustration" aria-hidden="true"><span>✓</span></div>
+            <h3>No tasks yet</h3>
+            <p>Add a task above to get started.</p>
+          </div>
+          <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <aside class="student-card" aria-label="Student details">
+    <span class="student-avatar" aria-hidden="true">M</span>
+    <span class="student-info">
+      <strong>MOHIT LILHARE</strong>
+      <span>PRN: 24070521044</span>
+      <span>BATCH: A2</span>
+    </span>
+  </aside>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

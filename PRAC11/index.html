@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A live class schedule and countdown to your next class."
+    />
+    <title>Class Countdown</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Class Countdown home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>Class<span class="brand-accent">Time</span></span>
+        </a>
+        <p class="live-label"><span class="live-dot"></span> LIVE SCHEDULE</p>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow" id="today-label">YOUR DAILY OVERVIEW</p>
+        <h1 id="page-title">Make today <span>count.</span></h1>
+        <p class="intro-copy">A little less watching the clock. A little more being ready.</p>
+      </section>
+
+      <section class="dashboard" aria-label="Class countdown and schedule">
+        <article class="countdown-card" aria-labelledby="countdown-heading">
+          <div class="card-topline">
+            <p class="eyebrow">UP NEXT</p>
+            <span class="now-badge"><span class="live-dot"></span> LIVE</span>
+          </div>
+          <h2 id="countdown-heading">Loading your schedule…</h2>
+          <p class="class-time" id="next-class-time"></p>
+          <p class="countdown-caption" id="countdown-caption" aria-live="polite">
+            Checking your next class
+          </p>
+          <div class="countdown" id="countdown" aria-live="polite">
+            <div class="time-unit">
+              <span class="time-value" id="hours">00</span>
+              <span class="time-label">HOURS</span>
+            </div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit">
+              <span class="time-value" id="minutes">00</span>
+              <span class="time-label">MINUTES</span>
+            </div>
+            <span class="time-separator" aria-hidden="true">:</span>
+            <div class="time-unit">
+              <span class="time-value" id="seconds">00</span>
+              <span class="time-label">SECONDS</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span class="clock-icon" aria-hidden="true">◷</span>
+            <span>Local time</span>
+            <time id="live-clock">--:--:--</time>
+          </div>
+        </article>
+
+        <section class="schedule-card" aria-labelledby="schedule-heading">
+          <div class="schedule-header">
+            <div>
+              <p class="eyebrow">STAY ON TRACK</p>
+              <h2 id="schedule-heading">Today’s classes</h2>
+            </div>
+            <span class="class-count" id="class-count"></span>
+          </div>
+          <ol class="schedule-list" id="schedule-list"></ol>
+        </section>
+      </section>
+    </main>
+
+    <aside class="student-card" aria-label="Student information">
+      <span class="student-label">MADE BY</span>
+      <strong>MOHIT LILHARE</strong>
+      <span>PRN <b>24070521044</b></span>
+      <span>BATCH <b>A2</b></span>
+    </aside>
+  </body>
+</html>

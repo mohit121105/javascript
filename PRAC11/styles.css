@@ -1,0 +1,435 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #20242c;
+  background: #f5f6f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -20%, rgba(217, 230, 255, 0.45), transparent 55%),
+    #f5f6f8;
+}
+
+.page {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 28px 0 145px;
+}
+
+.topbar,
+.brand,
+.live-label,
+.card-topline,
+.schedule-header,
+.card-footer {
+  display: flex;
+  align-items: center;
+}
+
+.topbar,
+.schedule-header {
+  justify-content: space-between;
+}
+
+.brand {
+  gap: 10px;
+  color: #20242c;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: -0.7px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  background: #6256dc;
+  color: white;
+  font-size: 17px;
+}
+
+.brand-accent,
+.intro h1 span {
+  color: #6256dc;
+}
+
+.live-label,
+.eyebrow,
+.student-label {
+  color: #858b99;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.live-label {
+  gap: 8px;
+  margin: 0;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #45bb8c;
+  box-shadow: 0 0 0 3px rgba(69, 187, 140, 0.13);
+}
+
+.intro {
+  margin: 72px 0 34px;
+  text-align: center;
+}
+
+.intro .eyebrow {
+  margin: 0 0 13px;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(36px, 6vw, 58px);
+  font-weight: 600;
+  letter-spacing: -2.8px;
+  line-height: 1.1;
+}
+
+.intro-copy {
+  margin: 14px 0 0;
+  color: #777d89;
+  font-size: 14px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.countdown-card,
+.schedule-card {
+  border: 1px solid #e9eaf0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(43, 47, 65, 0.045);
+}
+
+.countdown-card {
+  display: flex;
+  min-height: 365px;
+  flex-direction: column;
+  padding: 27px 30px 0;
+}
+
+.card-topline {
+  justify-content: space-between;
+}
+
+.card-topline .eyebrow,
+.schedule-header .eyebrow {
+  margin: 0 0 9px;
+}
+
+.now-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #f0fbf6;
+  color: #399c76;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.now-badge .live-dot {
+  width: 6px;
+  height: 6px;
+}
+
+.countdown-card h2,
+.schedule-header h2 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+}
+
+.class-time {
+  min-height: 19px;
+  margin: 6px 0 0;
+  color: #777d89;
+  font-size: 12px;
+}
+
+.countdown-caption {
+  margin: 31px 0 14px;
+  color: #858b99;
+  font-size: 11px;
+}
+
+.countdown {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.time-unit {
+  display: grid;
+  min-width: 65px;
+  gap: 6px;
+}
+
+.time-value {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 37px;
+  font-weight: 600;
+  letter-spacing: -2px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.time-label {
+  color: #999eaa;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.time-separator {
+  padding-top: 2px;
+  color: #c3c6d0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.card-footer {
+  gap: 8px;
+  min-height: 54px;
+  margin-top: auto;
+  border-top: 1px solid #f0f0f4;
+  color: #9297a3;
+  font-size: 11px;
+}
+
+.clock-icon {
+  color: #6256dc;
+  font-size: 19px;
+}
+
+.card-footer time {
+  margin-left: auto;
+  color: #4f5562;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.schedule-card {
+  padding: 27px 28px 20px;
+}
+
+.schedule-header {
+  margin-bottom: 17px;
+}
+
+.schedule-header h2 {
+  font-size: 19px;
+}
+
+.class-count {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f3f2ff;
+  color: #6256dc;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.schedule-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.class-row {
+  display: grid;
+  grid-template-columns: 66px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  min-height: 49px;
+  padding: 8px 11px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: #fafafd;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.class-row.is-next {
+  border-color: #dfdcff;
+  background: #f8f7ff;
+}
+
+.class-row.is-current {
+  border-color: #cdeee0;
+  background: #f4fbf7;
+}
+
+.class-period {
+  color: #777d89;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.class-info strong {
+  display: block;
+  color: #343945;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.class-info span {
+  display: block;
+  margin-top: 3px;
+  color: #989daa;
+  font-size: 9px;
+}
+
+.class-status {
+  color: #a0a4af;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.is-next .class-status {
+  color: #6256dc;
+}
+
+.is-current .class-status {
+  color: #399c76;
+}
+
+.empty-schedule {
+  padding: 20px 10px;
+  color: #777d89;
+  font-size: 12px;
+  text-align: center;
+}
+
+.student-card {
+  position: fixed;
+  right: 24px;
+  bottom: 20px;
+  z-index: 1;
+  display: grid;
+  gap: 4px;
+  min-width: 174px;
+  padding: 12px 15px;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 25px rgba(43, 47, 65, 0.08);
+  color: #777d89;
+  font-size: 9px;
+}
+
+.student-label {
+  font-size: 8px;
+}
+
+.student-card strong {
+  margin: 1px 0 2px;
+  color: #343945;
+  font-size: 10px;
+  letter-spacing: 0.4px;
+}
+
+.student-card b {
+  color: #4f5562;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .page {
+    width: min(560px, calc(100% - 32px));
+    padding-top: 20px;
+  }
+
+  .intro {
+    margin-top: 53px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .countdown-card {
+    min-height: 330px;
+  }
+}
+
+@media (max-width: 420px) {
+  .page {
+    width: calc(100% - 24px);
+    padding-bottom: 165px;
+  }
+
+  .intro {
+    margin: 43px 0 26px;
+  }
+
+  .intro h1 {
+    letter-spacing: -1.8px;
+  }
+
+  .intro-copy {
+    max-width: 285px;
+    margin-right: auto;
+    margin-left: auto;
+    line-height: 1.6;
+  }
+
+  .countdown-card,
+  .schedule-card {
+    padding-right: 19px;
+    padding-left: 19px;
+  }
+
+  .class-row {
+    grid-template-columns: 58px 1fr auto;
+    gap: 8px;
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .student-card {
+    right: 12px;
+    bottom: 12px;
+  }
+}
